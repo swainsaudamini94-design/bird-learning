@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Bird Learning</title>
+
+  <style>
+
+body{
+  text-align:center;
+  font-family:Arial;
+  background:#eaf6ff;
+}
+
+.bird{
+  display:block;
+  margin:20px auto;
+  width:90%;
+  max-width:350px;
+  background:white;
+  padding:15px;
+  border-radius:15px;
+  box-shadow:0 2px 8px gray;
+}
+
+img{
+  width:100%;
+  height:auto;
+  border-radius:12px;
+}
+
+h3{
+  font-size:28px;
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>Bird Learning App</h1>
+
+<div class="bird" onclick="speakBird('Parrot')">
+  <img src="images/parrot.jpg">
+  <h3>Parrot</h3>
+</div>
+
+<div class="bird" onclick="speakBird('Owl')">
+  <img src="images/owl.jpg">
+  <h3>Owl</h3>
+</div>
+
+<div class="bird" onclick="speakBird('Duck')">
+  <img src="images/duck.jpg">
+  <h3>Duck</h3>
+</div>
+
+<div class="bird" onclick="speakBird('Peacock')">
+  <img src="images/peacock.jpg">
+  <h3>Peacock</h3>
+</div>
+
+<div class="bird" onclick="speakBird('Crow')">
+  <img src="images/crow.jpg">
+  <h3>Crow</h3>
+</div>
+
+<div class="bird" onclick="speakBird('Sparrow')">
+  <img src="images/sparrow.jpg">
+  <h3>Sparrow</h3>
+</div>
+
+<div class="bird" onclick="speakBird('Pigeon')">
+  <img src="images/pigeon.jpg">
+  <h3>Pigeon</h3>
+</div>
+
+<div class="bird" onclick="speakBird('Eagle')">
+  <img src="images/eagle.jpg">
+  <h3>Eagle</h3>
+</div>
+
+<div class="bird" onclick="speakBird('Kingfisher')">
+  <img src="images/kingfisher.jpg">
+  <h3>Kingfisher</h3>
+</div>
+
+<div class="bird" onclick="speakBird('Flamingo')">
+  <img src="images/flamingo.jpg">
+  <h3>Flamingo</h3>
+</div>
+
+<div class="bird" onclick="speakBird('Penguin')">
+  <img src="images/penguin.jpg">
+  <h3>Penguin</h3>
+</div>
+
+<div class="bird" onclick="speakBird('Hen')">
+  <img src="images/hen.jpg">
+  <h3>Hen</h3>
+</div>
+
+<div class="bird" onclick="speakBird('Cock')">
+  <img src="images/cock.jpg">
+  <h3>Cock</h3>
+</div>
+
+<div class="bird" onclick="speakBird('Turkey')">
+  <img src="images/turkey.jpg">
+  <h3>Turkey</h3>
+</div>
+
+<div class="bird" onclick="speakBird('Swan')">
+  <img src="images/swan.jpg">
+  <h3>Swan</h3>
+</div>
+
+<div class="bird" onclick="speakBird('Woodpecker')">
+  <img src="images/woodpecker.jpg">
+  <h3>Woodpecker</h3>
+</div>
+
+<div class="bird" onclick="speakBird('Koel')">
+  <img src="images/koel.jpg">
+  <h3>Koel</h3>
+</div>
+
+<div class="bird" onclick="speakBird('Robin')">
+  <img src="images/robin.jpg">
+  <h3>Robin</h3>
+</div>
+
+<div class="bird" onclick="speakBird('Bulbul')">
+  <img src="images/bulbul.jpg">
+  <h3>Bulbul</h3>
+</div>
+
+<div class="bird" onclick="speakBird('Nightingle')">
+  <img src="images/nightingle.jpg">
+  <h3>Nightingle </h3>
+</div>
+
+<script>
+function speakBird(name){
+   let speech = new SpeechSynthesisUtterance(name);
+   speech.lang = "en-US";
+   window.speechSynthesis.speak(speech);
+}
+</script>
+
+</body>
+</html>
